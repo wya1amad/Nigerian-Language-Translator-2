@@ -1,2 +1,4 @@
-# Nigerian Language Translator
-A Python dictionary program that translates 20 English words into five Nigerian languages
+Name: Sylvester Ahmadu Ojochegbe
+
+Matric:BHU/26/04/09/0020
+
