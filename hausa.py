@@ -24,19 +24,4 @@ hausa_dictionary = {
     "God": "Allah"
 }
 
-print("WELCOME TO THE ENGLISH TO HAUSA DICTIONARY")
-print("1. Hausa")
 
-choice = input("Select a language (1): ")
-
-if choice == "1":
-    print("\nEnglish to Hausa Translations")
-    print("--------------------------------")
-
-    for english, hausa in hausa_dictionary.items():
-        print(english, ":", hausa)
-
-    print("\nTranslation completed.")
-
-else:
-    print("Invalid entry! Please select a valid language.")
